@@ -1,4 +1,4 @@
-# 👋 Hey, I'm [Vish]
+# 👋 Hey, I'm Vish
 
 ### 💻 Aspiring ML Engineer | 🗄️ Database Systems Enthusiast
 
