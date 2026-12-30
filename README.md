@@ -177,7 +177,7 @@ This profile will grow through real implementations, technical explorations and 
 
 Always happy to connect with people interested in:
 
-- 🧠 Machine Learning & AI Engineering
+- 🧠 Machine Learning 
 - 🗄️ PostgreSQL & Database Internals
 - ⚙️ Systems Engineering
 - 🚀 Building and Shipping
